@@ -1,0 +1,82 @@
+body {
+    background-color: #f0f4f8;
+    font-family: Arial, sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.profile-container {
+    display: grid;
+    max-width: 800px;
+    width: 80%;
+    gap: 20px;
+    grid-template-columns: 1fr 2fr;
+    grid-template-areas:
+        "pfp intro"
+        "hobby aspire";
+}
+
+.profile-picture {grid-area: pfp;}
+.introduction {grid-area: intro;}
+.hobbies {grid-area: hobby;}
+.aspirations {grid-area: aspire;}
+
+.card {
+    background-color: #ffffff;
+    border: 2px solid #e2e8f0;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0.05);
+}
+
+.profile-picture {
+    background-color: #cbd5e1;
+    border: 5px solid #4a5568;
+    border-radius: 50%;
+    min-height: 50px;
+    width: 200px;
+    height: 200px;
+}
+
+h2 {
+    color: #2d3748;
+    border-bottom: 2px solid #718096;
+    padding-bottom: 10px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+h3 {
+    color: #4a5568;
+}
+
+ul { 
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+    .profile-container {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "pfp"
+            "intro"
+            "hobby"
+            "aspire";
+    }
+    .profile-picture {
+        height: 150px;
+        min-height: auto;
+        width: 150px;
+        margin: 0 auto;
+    }
+}
