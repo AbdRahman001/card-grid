@@ -27,7 +27,7 @@ body {
 .aspirations {grid-area: aspire;}
 
 .card {
-    background-color: #ffffff;
+    background-color: #5c98f9;
     border: 2px solid #e2e8f0;
     border-radius: 15px;
     padding: 25px;
@@ -35,7 +35,7 @@ body {
 }
 
 .profile-picture {
-    background-color: #cbd5e1;
+    background-color: #5c98f9;
     border: 5px solid #4a5568;
     border-radius: 50%;
     min-height: 50px;
